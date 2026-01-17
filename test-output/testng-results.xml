@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="18" passed="18" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-15T16:47:28 IST" name="Suite" finished-at="2026-01-15T16:48:37 IST" duration-ms="69951">
+    <groups>
+    </groups>
+    <test started-at="2026-01-15T16:47:28 IST" name="Test" finished-at="2026-01-15T16:48:37 IST" duration-ms="69951">
+      <class name="test.QaBrainsCartTest">
+        <test-method is-config="true" signature="meth(java.lang.reflect.Method)[pri:0, instance:test.QaBrainsCartTest@752325ad]" started-at="2026-01-15T16:48:20 IST" name="meth" finished-at="2026-01-15T16:48:20 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.QaBrainsCartTest.cartpage1()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meth -->
+        <test-method signature="cartpage1()[pri:0, instance:test.QaBrainsCartTest@752325ad]" started-at="2026-01-15T16:48:20 IST" name="cartpage1" finished-at="2026-01-15T16:48:23 IST" duration-ms="3180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartpage1 -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:test.QaBrainsCartTest@752325ad]" started-at="2026-01-15T16:48:23 IST" name="aftmthd" finished-at="2026-01-15T16:48:23 IST" duration-ms="33" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=cartpage1 status=SUCCESS method=QaBrainsCartTest.cartpage1()[pri:0, instance:test.QaBrainsCartTest@752325ad] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+        <test-method is-config="true" signature="meth(java.lang.reflect.Method)[pri:0, instance:test.QaBrainsCartTest@752325ad]" started-at="2026-01-15T16:48:23 IST" name="meth" finished-at="2026-01-15T16:48:23 IST" duration-ms="10" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.QaBrainsCartTest.cartpage2()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meth -->
+        <test-method signature="cartpage2()[pri:0, instance:test.QaBrainsCartTest@752325ad]" started-at="2026-01-15T16:48:23 IST" name="cartpage2" finished-at="2026-01-15T16:48:26 IST" duration-ms="2587" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartpage2 -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:test.QaBrainsCartTest@752325ad]" started-at="2026-01-15T16:48:26 IST" name="aftmthd" finished-at="2026-01-15T16:48:26 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=cartpage2 status=SUCCESS method=QaBrainsCartTest.cartpage2()[pri:0, instance:test.QaBrainsCartTest@752325ad] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+      </class> <!-- test.QaBrainsCartTest -->
+      <class name="test.QaBrainsHomepageTest">
+        <test-method is-config="true" signature="meth(java.lang.reflect.Method)[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:47:53 IST" name="meth" finished-at="2026-01-15T16:47:53 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.QaBrainsHomepageTest.navigate()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meth -->
+        <test-method signature="navigate()[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:47:53 IST" name="navigate" finished-at="2026-01-15T16:47:53 IST" duration-ms="27" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigate -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:47:53 IST" name="aftmthd" finished-at="2026-01-15T16:47:53 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=navigate status=SUCCESS method=QaBrainsHomepageTest.navigate()[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+        <test-method is-config="true" signature="meth(java.lang.reflect.Method)[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:47:53 IST" name="meth" finished-at="2026-01-15T16:47:53 IST" duration-ms="9" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.QaBrainsHomepageTest.logos() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meth -->
+        <test-method signature="logos()[pri:1, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:47:53 IST" name="logos" finished-at="2026-01-15T16:47:53 IST" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logos -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:47:53 IST" name="aftmthd" finished-at="2026-01-15T16:47:53 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logos status=SUCCESS method=QaBrainsHomepageTest.logos()[pri:1, instance:test.QaBrainsHomepageTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+        <test-method is-config="true" signature="meth(java.lang.reflect.Method)[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:47:53 IST" name="meth" finished-at="2026-01-15T16:47:53 IST" duration-ms="8" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.QaBrainsHomepageTest.lhorder()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meth -->
+        <test-method signature="lhorder()[pri:2, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:47:53 IST" name="lhorder" finished-at="2026-01-15T16:47:54 IST" duration-ms="916" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lhorder -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:47:54 IST" name="aftmthd" finished-at="2026-01-15T16:47:54 IST" duration-ms="11" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=lhorder status=SUCCESS method=QaBrainsHomepageTest.lhorder()[pri:2, instance:test.QaBrainsHomepageTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+        <test-method is-config="true" signature="meth(java.lang.reflect.Method)[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:47:54 IST" name="meth" finished-at="2026-01-15T16:47:54 IST" duration-ms="9" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.QaBrainsHomepageTest.cicon()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meth -->
+        <test-method signature="cicon()[pri:3, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:47:54 IST" name="cicon" finished-at="2026-01-15T16:47:54 IST" duration-ms="230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cicon -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:47:54 IST" name="aftmthd" finished-at="2026-01-15T16:47:54 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=cicon status=SUCCESS method=QaBrainsHomepageTest.cicon()[pri:3, instance:test.QaBrainsHomepageTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+        <test-method is-config="true" signature="meth(java.lang.reflect.Method)[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:47:54 IST" name="meth" finished-at="2026-01-15T16:47:54 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.QaBrainsHomepageTest.picon()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meth -->
+        <test-method signature="picon()[pri:4, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:47:54 IST" name="picon" finished-at="2026-01-15T16:47:55 IST" duration-ms="138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- picon -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:47:55 IST" name="aftmthd" finished-at="2026-01-15T16:47:55 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=picon status=SUCCESS method=QaBrainsHomepageTest.picon()[pri:4, instance:test.QaBrainsHomepageTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+        <test-method is-config="true" signature="meth(java.lang.reflect.Method)[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:47:55 IST" name="meth" finished-at="2026-01-15T16:47:55 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.QaBrainsHomepageTest.product()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meth -->
+        <test-method signature="product()[pri:5, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:47:55 IST" name="product" finished-at="2026-01-15T16:48:08 IST" duration-ms="13041" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- product -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:48:08 IST" name="aftmthd" finished-at="2026-01-15T16:48:08 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=product status=SUCCESS method=QaBrainsHomepageTest.product()[pri:5, instance:test.QaBrainsHomepageTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+        <test-method is-config="true" signature="meth(java.lang.reflect.Method)[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:48:08 IST" name="meth" finished-at="2026-01-15T16:48:08 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.QaBrainsHomepageTest.wishlistbutton()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meth -->
+        <test-method signature="wishlistbutton()[pri:7, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:48:08 IST" name="wishlistbutton" finished-at="2026-01-15T16:48:08 IST" duration-ms="227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- wishlistbutton -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:48:08 IST" name="aftmthd" finished-at="2026-01-15T16:48:08 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=wishlistbutton status=SUCCESS method=QaBrainsHomepageTest.wishlistbutton()[pri:7, instance:test.QaBrainsHomepageTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+        <test-method is-config="true" signature="meth(java.lang.reflect.Method)[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:48:08 IST" name="meth" finished-at="2026-01-15T16:48:08 IST" duration-ms="9" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.QaBrainsHomepageTest.wishmessage()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meth -->
+        <test-method signature="wishmessage()[pri:8, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:48:08 IST" name="wishmessage" finished-at="2026-01-15T16:48:08 IST" duration-ms="364" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- wishmessage -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:48:08 IST" name="aftmthd" finished-at="2026-01-15T16:48:08 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=wishmessage status=SUCCESS method=QaBrainsHomepageTest.wishmessage()[pri:8, instance:test.QaBrainsHomepageTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+        <test-method is-config="true" signature="meth(java.lang.reflect.Method)[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:48:08 IST" name="meth" finished-at="2026-01-15T16:48:08 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.QaBrainsHomepageTest.links()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meth -->
+        <test-method signature="links()[pri:9, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:48:08 IST" name="links" finished-at="2026-01-15T16:48:08 IST" duration-ms="48" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- links -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:test.QaBrainsHomepageTest@3a52dba3]" started-at="2026-01-15T16:48:08 IST" name="aftmthd" finished-at="2026-01-15T16:48:08 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=links status=SUCCESS method=QaBrainsHomepageTest.links()[pri:9, instance:test.QaBrainsHomepageTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+      </class> <!-- test.QaBrainsHomepageTest -->
+      <class name="test.QaBrainsLogtest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:test.QaBrainsLogtest@1ce24091]" started-at="2026-01-15T16:47:28 IST" name="setup" finished-at="2026-01-15T16:47:40 IST" duration-ms="12463" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="meth(java.lang.reflect.Method)[pri:0, instance:test.QaBrainsLogtest@1ce24091]" started-at="2026-01-15T16:47:40 IST" name="meth" finished-at="2026-01-15T16:47:40 IST" duration-ms="125" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.QaBrainsLogtest.invalidcredential() throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meth -->
+        <test-method signature="invalidcredential()[pri:1, instance:test.QaBrainsLogtest@1ce24091]" started-at="2026-01-15T16:47:40 IST" name="invalidcredential" finished-at="2026-01-15T16:47:47 IST" duration-ms="6535" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidcredential -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:test.QaBrainsLogtest@1ce24091]" started-at="2026-01-15T16:47:47 IST" name="aftmthd" finished-at="2026-01-15T16:47:47 IST" duration-ms="20" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=invalidcredential status=SUCCESS method=QaBrainsLogtest.invalidcredential()[pri:1, instance:test.QaBrainsLogtest@1ce24091] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+        <test-method is-config="true" signature="meth(java.lang.reflect.Method)[pri:0, instance:test.QaBrainsLogtest@1ce24091]" started-at="2026-01-15T16:47:47 IST" name="meth" finished-at="2026-01-15T16:47:47 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.QaBrainsLogtest.clearthetext1()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meth -->
+        <test-method signature="clearthetext1()[pri:2, instance:test.QaBrainsLogtest@1ce24091]" started-at="2026-01-15T16:47:47 IST" name="clearthetext1" finished-at="2026-01-15T16:47:47 IST" duration-ms="353" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearthetext1 -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:test.QaBrainsLogtest@1ce24091]" started-at="2026-01-15T16:47:47 IST" name="aftmthd" finished-at="2026-01-15T16:47:47 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=clearthetext1 status=SUCCESS method=QaBrainsLogtest.clearthetext1()[pri:2, instance:test.QaBrainsLogtest@1ce24091] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+        <test-method is-config="true" signature="meth(java.lang.reflect.Method)[pri:0, instance:test.QaBrainsLogtest@1ce24091]" started-at="2026-01-15T16:47:47 IST" name="meth" finished-at="2026-01-15T16:47:47 IST" duration-ms="9" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.QaBrainsLogtest.validcredential() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meth -->
+        <test-method signature="validcredential()[pri:2, instance:test.QaBrainsLogtest@1ce24091]" started-at="2026-01-15T16:47:47 IST" name="validcredential" finished-at="2026-01-15T16:47:53 IST" duration-ms="5753" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validcredential -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:test.QaBrainsLogtest@1ce24091]" started-at="2026-01-15T16:47:53 IST" name="aftmthd" finished-at="2026-01-15T16:47:53 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=validcredential status=SUCCESS method=QaBrainsLogtest.validcredential()[pri:2, instance:test.QaBrainsLogtest@1ce24091] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:test.QaBrainsLogtest@1ce24091]" started-at="2026-01-15T16:48:36 IST" name="teardown" finished-at="2026-01-15T16:48:37 IST" duration-ms="1252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- test.QaBrainsLogtest -->
+      <class name="test.QaBrainsProductTest">
+        <test-method is-config="true" signature="meth(java.lang.reflect.Method)[pri:0, instance:test.QaBrainsProductTest@2a5c8d3f]" started-at="2026-01-15T16:48:08 IST" name="meth" finished-at="2026-01-15T16:48:08 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.QaBrainsProductTest.productitem1() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meth -->
+        <test-method signature="productitem1()[pri:0, instance:test.QaBrainsProductTest@2a5c8d3f]" started-at="2026-01-15T16:48:08 IST" name="productitem1" finished-at="2026-01-15T16:48:15 IST" duration-ms="6125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productitem1 -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:test.QaBrainsProductTest@2a5c8d3f]" started-at="2026-01-15T16:48:15 IST" name="aftmthd" finished-at="2026-01-15T16:48:15 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=productitem1 status=SUCCESS method=QaBrainsProductTest.productitem1()[pri:0, instance:test.QaBrainsProductTest@2a5c8d3f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+        <test-method is-config="true" signature="meth(java.lang.reflect.Method)[pri:0, instance:test.QaBrainsProductTest@2a5c8d3f]" started-at="2026-01-15T16:48:15 IST" name="meth" finished-at="2026-01-15T16:48:15 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.QaBrainsProductTest.productitem2()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meth -->
+        <test-method signature="productitem2()[pri:0, instance:test.QaBrainsProductTest@2a5c8d3f]" started-at="2026-01-15T16:48:15 IST" name="productitem2" finished-at="2026-01-15T16:48:16 IST" duration-ms="1507" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productitem2 -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:test.QaBrainsProductTest@2a5c8d3f]" started-at="2026-01-15T16:48:16 IST" name="aftmthd" finished-at="2026-01-15T16:48:16 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=productitem2 status=SUCCESS method=QaBrainsProductTest.productitem2()[pri:0, instance:test.QaBrainsProductTest@2a5c8d3f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+        <test-method is-config="true" signature="meth(java.lang.reflect.Method)[pri:0, instance:test.QaBrainsProductTest@2a5c8d3f]" started-at="2026-01-15T16:48:16 IST" name="meth" finished-at="2026-01-15T16:48:16 IST" duration-ms="7" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.QaBrainsProductTest.removefromcart() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meth -->
+        <test-method signature="removefromcart()[pri:0, instance:test.QaBrainsProductTest@2a5c8d3f]" started-at="2026-01-15T16:48:16 IST" name="removefromcart" finished-at="2026-01-15T16:48:20 IST" duration-ms="3575" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- removefromcart -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:test.QaBrainsProductTest@2a5c8d3f]" started-at="2026-01-15T16:48:20 IST" name="aftmthd" finished-at="2026-01-15T16:48:20 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=removefromcart status=SUCCESS method=QaBrainsProductTest.removefromcart()[pri:0, instance:test.QaBrainsProductTest@2a5c8d3f] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+      </class> <!-- test.QaBrainsProductTest -->
+      <class name="test.QaBrainCheckoutTest">
+        <test-method is-config="true" signature="meth(java.lang.reflect.Method)[pri:0, instance:test.QaBrainCheckoutTest@279fedbd]" started-at="2026-01-15T16:48:26 IST" name="meth" finished-at="2026-01-15T16:48:26 IST" duration-ms="9" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void test.QaBrainCheckoutTest.checkoutpg()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- meth -->
+        <test-method signature="checkoutpg()[pri:0, instance:test.QaBrainCheckoutTest@279fedbd]" started-at="2026-01-15T16:48:26 IST" name="checkoutpg" finished-at="2026-01-15T16:48:36 IST" duration-ms="10687" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutpg -->
+        <test-method is-config="true" signature="aftmthd(org.testng.ITestResult)[pri:0, instance:test.QaBrainCheckoutTest@279fedbd]" started-at="2026-01-15T16:48:36 IST" name="aftmthd" finished-at="2026-01-15T16:48:36 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkoutpg status=SUCCESS method=QaBrainCheckoutTest.checkoutpg()[pri:0, instance:test.QaBrainCheckoutTest@279fedbd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftmthd -->
+      </class> <!-- test.QaBrainCheckoutTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

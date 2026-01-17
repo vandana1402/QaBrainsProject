@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="test.QaBrainsProductTest">
+        <methods>
+          <include name="teardown"/>
+          <include name="productitem2"/>
+          <include name="productitem1"/>
+          <include name="meth"/>
+          <include name="removefromcart"/>
+          <include name="setup"/>
+          <include name="aftmthd"/>
+        </methods>
+      </class> <!-- test.QaBrainsProductTest -->
+      <class name="test.QaBrainsCartTest">
+        <methods>
+          <include name="teardown"/>
+          <include name="meth"/>
+          <include name="cartpage2"/>
+          <include name="setup"/>
+          <include name="cartpage1"/>
+          <include name="aftmthd"/>
+        </methods>
+      </class> <!-- test.QaBrainsCartTest -->
+      <class name="test.QaBrainCheckoutTest">
+        <methods>
+          <include name="teardown"/>
+          <include name="meth"/>
+          <include name="setup"/>
+          <include name="checkoutpg"/>
+          <include name="aftmthd"/>
+        </methods>
+      </class> <!-- test.QaBrainCheckoutTest -->
+      <class name="test.QaBrainsHomepageTest">
+        <methods>
+          <include name="teardown"/>
+          <include name="links"/>
+          <include name="meth"/>
+          <include name="wishmessage"/>
+          <include name="product"/>
+          <include name="wishlistbutton"/>
+          <include name="setup"/>
+          <include name="logos"/>
+          <include name="picon"/>
+          <include name="navigate"/>
+          <include name="cicon"/>
+          <include name="lhorder"/>
+          <include name="aftmthd"/>
+        </methods>
+      </class> <!-- test.QaBrainsHomepageTest -->
+      <class name="test.QaBrainsLogtest">
+        <methods>
+          <include name="teardown"/>
+          <include name="meth"/>
+          <include name="clearthetext1"/>
+          <include name="setup"/>
+          <include name="invalidcredential"/>
+          <include name="validcredential"/>
+          <include name="aftmthd"/>
+        </methods>
+      </class> <!-- test.QaBrainsLogtest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
